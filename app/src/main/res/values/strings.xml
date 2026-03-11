@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="label_my_tasks">Minhas Tarefas</string>
+    <string name="hint_task_name">Nome da tarefa</string>
+    <string name="hint_description">Descrição</string>
+    <string name="action_add">Adicionar Tarefa</string>
+    <string name="message_require_title">Informe o nome da tarefa</string>
+</resources>
